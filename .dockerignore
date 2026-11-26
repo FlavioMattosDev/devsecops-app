@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.venv
+venv
+tests
+coverage.xml
+.coverage
+.scannerwork
+sonar-project.properties
+requirements-dev.txt
+README.md
